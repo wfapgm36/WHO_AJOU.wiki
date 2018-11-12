@@ -1,8 +1,8 @@
 SERVER REST API 
 
-router.get("/boards") // Database에 저장된 모든 게시글 목록 불러오기  
-router.get("/boards/view") // 게시글 상세보기
-router.get("/") //컬렉션을 쿼리하고 가장 최근 사용자를 먼저 반환(descending) <- main page로 임시 설정
+router.get("/boards") // Database에 저장된 모든 게시글 목록 불러오기<br>  
+router.get("/boards/view") // 게시글 상세보기<br>
+router.get("/") //컬렉션을 쿼리하고 가장 최근 사용자를 먼저 반환(descending) <- main page로 임시 설정<br>
 router.get("/signup") // signup 페이지로 rendering (이건 프론트에서 쓰시면 저희 쪽에서 지우면 되는 코드입니다.)
 router.post("/boards") // 작성한 게시글을 db에 저장
 router.get("/board_write") // 게시글 작성 페이지로 rendering ( 이건 프론트에서 쓰시면 저희 쪽에서 지우면 되는 코드입니다.)
