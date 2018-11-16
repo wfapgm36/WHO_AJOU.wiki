@@ -8,10 +8,10 @@ router.post('/signup')<br>
 router.post("/login") // login 정보를 통해 login 가능 여부 판단 ( login 실패시 message return ) <br>
 
 <h4>3. 게시판</h4>
-1.  ***게시글 읽기***<br>
+1.  게시글 읽기<br><br>
 router.get("/boards") // Database에 저장된 모든 게시글 목록 불러오기<br>  
 router.get("/boards/view") // 게시글 상세보기<br>
-2. **게시글 쓰기**<br>
+2.  게시글 쓰기<br><br>
 router.post("/boards") // 작성한 게시글을 db에 저장<br>
 
 <h4>4. 회원정보</h4>
