@@ -1,7 +1,7 @@
 SERVER REST API 
 
 <h4>1. 회원가입</h4>
-<h5>username/password/nickname/email/major</h5>
+<h4>username/password/nickname/email/major</h4>
 router.post('/signup')<br>
 
 <h4>2. 로그인</h4>
