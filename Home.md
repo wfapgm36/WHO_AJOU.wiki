@@ -1,5 +1,6 @@
 SERVER REST API 
 
+<h1> 1. 회원가입 </h1>
 router.get("/boards") // Database에 저장된 모든 게시글 목록 불러오기<br>  
 router.get("/boards/view") // 게시글 상세보기<br>
 router.get("/")<br>
