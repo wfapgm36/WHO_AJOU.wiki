@@ -12,7 +12,7 @@ router.post("/api/login") // login 정보를 통해 login 가능 여부 판단 �
 <h4>writer/title/contents/comments/count/createAt/deleted</h4>
 <h4>게시글 읽기</h4>
 router.get("/api/board") // Database에 저장된 모든 게시글 목록 반환<br>  
-router.get("/api/board/view") // 게시글 상세 정보 반환<br>
+router.get("/api/board/view/:id") // 게시글 상세 정보 반환<br>
 <h4>게시글 쓰기 / 수정 / 삭제</h4>
 router.post("/api/board") // 작성한 게시글을 db에 저장<br>
 router.put("/api/board") // 작성한 게시글 수정<br>
