@@ -35,7 +35,8 @@ router.get('/api/email-verification/:URL') //e-mail 인증시 인증페이지
 
 <h3>6. class(lecture) </h3>
 <h4>강의 스키마: major/name/professor/description/prrequisite/isPre/semester/classId/type</h4>
-<h4>강의평가 스키마: writer/teamProject_grade{grade,count}/homework_grade{grade,count}/test_grade{grade,count}/skill_grade{grade,count}/enrollment_level/memo1/memo2/memo3/memo4</h4>
+<h4>강의평가 스키마: writer/teamProject_grade{grade,count}/homework_grade{grade,count}/test_grade{grade,count}/</h4>
+<h4>skill_grade{grade,count}/enrollment_level/memo1/memo2/memo3/memo4</h4>
 router.get("/api/class/allclass") // 존재하는 모든 class 정보 반환<br>
 router.post("/api/class/create") // 강의 생성<br>
 router.post("/api/class/evaluation") // 강의 평가 작성<br>
