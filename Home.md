@@ -33,4 +33,10 @@ router.get("/api/user/list") // 회원 목록 반환
 <h3>5. 이메일 인증</h3>
 router.get('/api/email-verification/:URL') //e-mail 인증시 인증페이지
 
-<h3>6. class </h3>
+<h3>6. class(lecture) </h3>
+<h4>강의 스키마: major/name/professor/description/prrequisite/isPre/semester/classId/type</h4>
+<h4>강의평가 스키마: writer/teamProject_grade{grade,count}/homework_grade{grade,count}/test_grade{grade,count}/skill_grade{grade,count}/enrollment_level/memo1/memo2/memo3/memo4</h4>
+router.get("/api/class/allclass") // 존재하는 모든 class 정보 반환<br>
+router.post("/api/class/create") // 강의 생성<br>
+router.post("/api/class/evaluation") // 강의 평가 작성<br>
+router.get("api/class/evaluation/:name") // 해당 과목의 강의평가 정보 반환(강의 반환)
